@@ -1,0 +1,7 @@
+GDM Marketing Command Center: an internal web app for Gregg (founder of Web Palm Beaches, Grand Strand Digital, Capitol CoDesign, Tech Palm Beaches and The Silver Gap) and his staff to run social media and paid advertising for all his businesses and clients from one place.
+
+It connects to every social platform and ad network through Zernio's API (one server-side API key; one Zernio profile per business). Phase 1 (this build): a database of brands, connected accounts, metric snapshots, scheduled posts and daily ad metrics; a sync job that pulls from Zernio every few hours and on demand; and a read-only dashboard with a brand filter and period picker, KPI cards (exposure, followers gained, engagement rate, posts published, ad spend, ad results), brand cards, upcoming posts, an ad spend chart, account health and alerts (expiring connections, brands not connected, failed posts).
+
+Later phases: post composer and bulk CSV scheduling with an approval queue, a content calendar, ads monitoring and approval-gated ad changes, leads flowing into Gregg's Floot sales CRM, AI caption help and weekly reviews, and a client portal where clients view and approve.
+
+Rules: nothing posts, spends or changes anything on a platform without an explicit human approval in the app. Copy rules for Gregg's own brands: no em dashes, never call Gregg an attorney, no promised results. Time zone America/New_York.

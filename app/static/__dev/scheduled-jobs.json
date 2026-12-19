@@ -1,0 +1,7 @@
+{
+  "zernioSync": {
+    "enabled": true,
+    "schedule": "17 */4 * * *",
+    "timezone": "America/New_York"
+  }
+}

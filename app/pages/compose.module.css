@@ -1,0 +1,41 @@
+.page {
+  padding: var(--spacing-6) clamp(var(--spacing-4), 3vw, var(--spacing-8)) var(--spacing-12);
+  max-width: 78rem;
+}
+
+.header {
+  margin-bottom: var(--spacing-4);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-weight: 600;
+  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: var(--spacing-1) 0 0;
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+}
+
+.panel {
+  margin-top: var(--spacing-4);
+  padding: var(--spacing-6);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+}
+
+.skeleton {
+  height: 32rem;
+  border-radius: var(--radius-lg);
+}
+
+.error {
+  padding: var(--spacing-4);
+  border: 1px solid var(--error);
+  border-radius: var(--radius-lg);
+}

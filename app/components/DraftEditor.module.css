@@ -1,0 +1,262 @@
+.editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 1fr);
+  gap: var(--spacing-6);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .editor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  min-width: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+.subLabel {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.labelRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--spacing-2);
+  flex-wrap: wrap;
+}
+
+.counters {
+  display: flex;
+  gap: var(--spacing-2);
+  flex-wrap: wrap;
+}
+
+.counter {
+  font-family: var(--font-family-monospace);
+  font-size: 0.7rem;
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+}
+
+.counterOver {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.accounts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+.account {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-2) var(--spacing-3);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.accountPlatform {
+  font-weight: 600;
+}
+
+.accountName {
+  color: var(--muted-foreground);
+  font-size: 0.78rem;
+}
+
+.switchRow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.customBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+  padding-left: var(--spacing-3);
+  border-left: 2px solid var(--hairline);
+}
+
+.when {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  flex-wrap: wrap;
+}
+
+.dateButton {
+  justify-content: flex-start;
+}
+
+.time {
+  width: 8.5rem;
+}
+
+.tz {
+  font-family: var(--font-family-monospace);
+  font-size: 0.72rem;
+  color: var(--muted-foreground);
+}
+
+.icon {
+  width: 0.95rem;
+  height: 0.95rem;
+  flex-shrink: 0;
+}
+
+.warnings {
+  list-style: none;
+  margin: 0;
+  padding: var(--spacing-3);
+  border-radius: var(--radius-md);
+  border: 1px solid color-mix(in srgb, var(--warning) 50%, var(--hairline));
+  background: color-mix(in srgb, var(--warning) 8%, var(--card));
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  font-size: 0.82rem;
+}
+
+.warnings li {
+  display: flex;
+  gap: var(--spacing-2);
+  align-items: flex-start;
+}
+
+.warnings li svg {
+  color: var(--warning);
+  margin-top: 2px;
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing-2);
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.footnote {
+  margin: 0;
+  text-align: right;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.preview {
+  position: sticky;
+  top: 4.5rem;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  padding: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.previewHead {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.previewMeta {
+  font-family: var(--font-family-monospace);
+  font-size: 0.7rem;
+  color: var(--muted-foreground);
+}
+
+.chip {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.previewBody {
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.placeholder {
+  color: var(--muted-foreground);
+}
+
+.mediaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-2);
+}
+
+.mediaImg,
+.mediaVideo {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--hairline);
+  background: var(--muted);
+}
+
+.mediaVideo {
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.noMedia {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.previewComment {
+  font-size: 0.78rem;
+  color: var(--muted-foreground);
+  border-top: 1px solid var(--hairline);
+  padding-top: var(--spacing-2);
+}
+
+.emptyState {
+  padding: var(--spacing-8);
+  border: 1px dashed var(--hairline);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  color: var(--muted-foreground);
+}

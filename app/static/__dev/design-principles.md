@@ -1,0 +1,8 @@
+Distinctive thread: broadcast control room. The app is a calm, precise instrument panel for running many brands at once: ink surfaces, hairline rules instead of heavy boxes, tabular numerals everywhere a number appears, and ONE signal color (signal orange, a nod to the Silver Gap and Tech Palm Beaches oranges) reserved for what needs attention or is the primary action. Engineered-premium, not playful.
+Modes: both. Dark is the signature (control-room ink); light is a warm paper version of the same system. Default follows the system setting.
+Pacing: tight. This is a dashboard and a tool: compact rows, dense cards, 12px-16px gaps, small caps labels above big numbers.
+Surfaces: background is the deepest ink (or warm paper in light); cards sit one step lighter with a 1px hairline border and almost no shadow. Sections are separated by hairlines and small uppercase labels, not by color blocks.
+Accent: signal orange only for the primary button, focus rings, the "needs attention" state and the single most important number. Brand colors from each business appear only as small 8px chips/dots identifying the brand, never as fills.
+Status: success green, warning amber, error red, used as small dots and quiet tinted badges, never large fills.
+Type: Bricolage Grotesque for display (page title, big KPI numbers, brand names), IBM Plex Sans for UI and body, IBM Plex Mono for timestamps, IDs and small metric captions. All numbers use font-variant-numeric: tabular-nums.
+Shape: small radius (6px controls, 10px cards), no pill-shaped cards. Charts are thin-stroked lines and slim bars on hairline grids, with the signal orange for the current period and a muted neutral for comparison.
